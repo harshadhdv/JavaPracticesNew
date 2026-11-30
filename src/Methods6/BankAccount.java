@@ -62,6 +62,7 @@ public class BankAccount {
 
             switch (opt){
                 case 1 :
+
                     System.out.println("current Balance is " + acc1.deposit(s));
                     break;
                 case 2 :
