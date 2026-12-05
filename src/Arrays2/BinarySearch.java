@@ -5,7 +5,7 @@ package Arrays2;
 public class BinarySearch {
     public static void main(String[] args){
         int[] arr = {10,20,30,40,50,60,70,80,90,100}; //declaring array
-        int target = 80 ; //declaring the target
+        int target = 90 ; //declaring the target
 
         int low = 0 ; //initialising the low to 0 because indexing starts from 0 .
         int high = arr.length-1; //initialising high as last index .
