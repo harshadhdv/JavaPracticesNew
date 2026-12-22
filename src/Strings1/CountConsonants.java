@@ -15,6 +15,7 @@ public class CountConsonants {
         int count = 0 ;
         for (int i = 0 ; i<str.length() ; i++){
             char ch = Character.toLowerCase(str.charAt(i));
+            //converting the each charector inside the loop for time complexity .
             if (ch>='a'&&ch<='z'){
                 if (ch!='a' && ch!='e'&& ch!='i' && ch!='o' && ch!='u'){
                     count++;
